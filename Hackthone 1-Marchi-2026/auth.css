@@ -1,0 +1,42 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #16274a, #16274a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    box-sizing: border-box;
+}
+
+.auth-container {
+    background: white;
+    padding: 50px;
+    width: 350px;
+    border-radius: 10px;
+    text-align: center;
+}
+h2{
+    color: #16274a;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    width: 107%;
+    padding: 10px;
+    background: #16274a;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+a {
+    color: #16274a;
+    margin-left: .3rem;
+    text-decoration: none;
+}

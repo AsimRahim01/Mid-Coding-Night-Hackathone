@@ -1,0 +1,38 @@
+body {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    font-family: Arial;
+    padding: 30px;
+    background: #f4f6f9;
+}
+
+.form {
+    background: white;
+    padding: 50px;
+    width: 500px;
+    border-radius: 10px;
+}
+
+input, textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+}
+
+#addBtn {
+    width: 103.4%;
+    padding: 14px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 8px;
+}

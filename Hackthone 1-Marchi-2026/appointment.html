@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Appointments</title>
+    <link rel="stylesheet" href="appointments.css">
+</head>
+
+<body>
+
+    <h2>Appointment Management</h2>
+
+    <div class="form">
+        <input id="patient_id" placeholder="Patient ID">
+        <input type="datetime-local" id="date">
+        <button id="bookBtn">Book Appointment</button>
+    </div>
+
+    <div id="appointmentList"></div>
+
+    <script type="module" src="appointments.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+</body>
+
+</html>
